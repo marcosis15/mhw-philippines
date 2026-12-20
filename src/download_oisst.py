@@ -1,4 +1,9 @@
-"""Download Script"""
+"""This script grabs ERDDAP year sea surface temperature files for the Philippines.
+The data is OISST v2.1, for 4–22°N, 112–130°E, years 1982–2025.
+Then it grabs the missing dates from the year files and pulls the NCEI daily files.
+The year data is put into data/raw/ and the day data is in data/raw/ncei/.
+To run, select the mhw interpreter and click ▶. 
+Safe to rerun: files that already exist are skipped." That says why it's safe to rerun."""
 from pathlib import Path
 import requests
 import time
